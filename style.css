@@ -1,0 +1,169 @@
+/* --- Vintage Indian Aesthetic & Base Setup --- */
+:root {
+    --paper-bg: #f5eedc;
+    --ink-dark: #3a2e28;
+    --henna-red: #8b3a3a;
+    --marigold: #d99b2e;
+    --indigo-night: #1a2431;
+    --gold: #cba135;
+    --faded-green: #5c6b53;
+}
+
+body {
+    background-color: var(--paper-bg);
+    /* Subtle texture simulating old handmade paper */
+    background-image: radial-gradient(var(--ink-dark) 0.5px, transparent 0.5px);
+    background-size: 20px 20px;
+    background-attachment: fixed;
+    color: var(--ink-dark);
+    font-family: 'Georgia', serif;
+    padding: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* --- Interactive Editable Areas --- */
+[contenteditable="true"] {
+    transition: all 0.3s ease;
+    padding: 10px;
+    border-radius: 4px;
+    outline: none;
+    border: 1px dashed transparent;
+}
+
+[contenteditable="true"]:hover {
+    background-color: rgba(217, 155, 46, 0.1); /* Light marigold hover */
+    cursor: text;
+}
+
+[contenteditable="true"]:focus {
+    border: 1px dashed var(--henna-red);
+    background-color: rgba(255, 255, 255, 0.5);
+    box-shadow: inset 0 0 10px rgba(139, 58, 58, 0.1);
+}
+
+/* --- Introduction Section --- */
+.intro-section {
+    text-align: center;
+    border: 3px double var(--henna-red);
+    padding: 40px;
+    margin-bottom: 40px;
+    background-color: #faf5eb;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+}
+
+.intro-section h1 {
+    font-family: 'Palatino Linotype', serif;
+    color: var(--henna-red);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.image-frame {
+    width: 220px;
+    height: 280px;
+    margin: 20px auto;
+    border: 8px solid #fff;
+    background-color: #e3dccf;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--faded-green);
+    font-style: italic;
+    transition: transform 0.3s ease;
+}
+
+.image-frame:hover {
+    transform: rotate(-2deg) scale(1.02);
+}
+
+/* --- Likings Section --- */
+.likings-section {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    border-top: 2px dashed var(--marigold);
+    border-bottom: 2px dashed var(--marigold);
+    margin-bottom: 40px;
+}
+
+.likings-section h2 {
+    color: var(--marigold);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    width: 100%;
+}
+
+.list-container h3 {
+    color: var(--faded-green);
+    border-bottom: 1px solid var(--faded-green);
+    padding-bottom: 5px;
+}
+
+/* --- Poetry Section (Starry Indigo Vibe) --- */
+.poetry-section {
+    background-color: var(--indigo-night);
+    color: var(--gold);
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px 10px 50px 50px; /* Archway shape reminiscent of Mughal architecture */
+    margin-bottom: 40px;
+    /* Subtle starry background effect */
+    background-image: 
+        radial-gradient(circle at 15% 20%, var(--gold) 1px, transparent 1.5px),
+        radial-gradient(circle at 85% 40%, #fff 1px, transparent 1.5px),
+        radial-gradient(circle at 50% 80%, var(--gold) 1px, transparent 1.5px);
+    box-shadow: inset 0 0 30px rgba(0,0,0,0.5);
+}
+
+.poetry-section h2 {
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.poetry-section pre {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 1.5em;
+    white-space: pre-wrap;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+/* --- Weekly Insights (Vintage Ledger Style) --- */
+.insights-section {
+    padding: 30px;
+   
+    border: px solid var(--ink-dark);
+}
+
+.insights-section h2 {
+    text-align: center;
+    color: var(--ink-dark);
+    border-bottom: 3px solid var(--ink-dark);
+    padding-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+th, td {
+   
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    
+    color: var(--ink-dark);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+h2{
+    color: rgb(245, 50, 50);
+}
